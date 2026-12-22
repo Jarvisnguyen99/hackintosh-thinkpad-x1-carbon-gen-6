@@ -1,4 +1,4 @@
-# Hackintosh ThinkPad X1 Carbon Gen 6 (i5-8250U)
+# Hackintosh ThinkPad X1 Carbon Gen 6
 
 Cấu hình **OpenCore Hackintosh** dành cho **Lenovo ThinkPad X1 Carbon Gen 6** (CPU Intel Core i5-8250U).
 
